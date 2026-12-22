@@ -92,7 +92,7 @@ Transformez les modules A et B en deux services Web indépendants :
  
 - **Git.** Clonez le dépôt du mini-projet (sans le forker), utilisez le compte de l’équipe et poussez régulièrement. Chaque membre valide ses contributions sous son propre nom d’auteur.
 - **Outils.** Les frameworks PHP sont interdits. Les bibliothèques spécialisées (JWT, journalisation) sont autorisées si elles sont citées et comprises.
-- **Assistants IA.** Ils sont autorisés si leur usage est déclaré dans le README. Chaque étudiant doit pouvoir expliquer et modifier le code remis.
+- **Assistants IA.** Les prompts IA utilisés doivent obligatoirement se trouver dans un dossier nommé "prompts", en mentionnant le nom et la version du LLM utilisé.
 - **Éthique.** Les tests d’attaque portent uniquement sur votre application, dans votre environnement de laboratoire. Tout test sur les systèmes de l’établissement, d’une autre équipe ou d’un tiers est interdit et sanctionné.
 - **Participation.** Chaque membre contribue au développement, à l’analyse des risques, aux tests et à la documentation.
  
