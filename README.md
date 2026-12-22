@@ -27,7 +27,9 @@ Une application Web peut répondre à tous ses besoins fonctionnels et rester vu
 ## 2️⃣ 💡 Sujet
  
 Chaque équipe propose une application originale répondant à un besoin réel, dans le domaine de son choix (santé, éducation, commerce, administration, réservation, etc.). Deux équipes ne peuvent pas traiter le même sujet.
- 
+
+**Les sujet devront être soumis à validation par les chargés de TP**.
+
 L’application respecte les contraintes suivantes :
  
 - **Deux modules interdépendants.** Le module A gère les entités E1, le module B les entités E2. A a besoin des données de B pour fonctionner.
