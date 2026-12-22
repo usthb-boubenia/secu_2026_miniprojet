@@ -110,7 +110,7 @@ Transformez les modules A et B en deux services Web indépendants :
  
 - 🎬 **Vidéo (5 minutes maximum).** Fonctionnalités, deux architectures, attaques avant et après correction, déploiement.
  
-- 🖥️ **Démonstration.** Application fonctionnelle en HTTPS, droits d’accès vérifiables et restauration d’une sauvegarde.
+- 🖥️ **Démonstration.** la démonstration se fera en présentiel ou en ligne. Prévoir la démonstration de l'Application fonctionnelle avec droits d’accès vérifiables et restauration d’une sauvegarde.
  
 ---
  
