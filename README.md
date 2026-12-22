@@ -68,8 +68,8 @@ Transformez les modules A et B en deux services Web indépendants :
 - certains utilisateurs accèdent seulement à A, d’autres seulement à B, d’autres aux deux ;
 - les appels entre services sont authentifiés, et A n’obtient de B que les données nécessaires ;
 - la panne d’un service est gérée (délai maximal, message d’erreur, cohérence des données).
- 
-### 🚀 Phase 4 : exploitation et déploiement
+
+### ⭐ Bonus 1 : exploitation et déploiement
  
 - Déploiement sur une machine virtuelle Linux avec Apache ou Nginx.
 - HTTPS avec un certificat d’une autorité de certification locale.
@@ -77,9 +77,14 @@ Transformez les modules A et B en deux services Web indépendants :
 - Journalisation des événements de sécurité.
 - Un script de sauvegarde des bases et une restauration testée.
  
-### ⭐ Bonus
+### ⭐ Bonus 2 : gestion avancée des autorisation/authentification
  
-Autorisation déléguée avec OAuth 2.0, authentification avec OpenID Connect, authentification multifacteur, conteneurisation ou tests de sécurité automatisés. Un bonus n’est noté que si le travail obligatoire est réalisé.
+- Autorisation déléguée avec OAuth 2.0,
+- authentification avec OpenID Connect,
+- authentification multifacteur,
+- conteneurisation ou tests de sécurité automatisés. 
+
+**Un bonus n’est noté que si le travail obligatoire est réalisé.**
  
 ---
  
