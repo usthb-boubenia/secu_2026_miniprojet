@@ -1,6 +1,6 @@
 # 🔐 Mini-projet Web : conception, sécurisation et déploiement
  
-3e année ingénieur informatique, spécialité sécurité · Module Web · Équipes de 6 · Durée : 2 semaines bloquées (10 jours ouvrés)
+3e année ingénieur informatique, spécialité sécurité · Module Web · Équipes de 6
  
 ---
  
