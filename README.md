@@ -47,7 +47,7 @@ Développez une application PHP/MySQL unique contenant les modules A et B : auth
  
 ### 🛡️ Phase 2 : analyse et sécurisation
  
-Démontrez et corrigez les quatre vulnérabilités suivantes. Appliquez aussi, sans démonstration obligatoire, le hachage des mots de passe, la limitation des essais de connexion et la protection des sessions (cookies et expiration).
+Démontrez et corrigez les quatre vulnérabilités suivantes. Appliquez aussi, le hachage des mots de passe, la limitation des essais de connexion et la protection des sessions (cookies et expiration).
  
 1. Injection SQL.
 2. Cross-Site Scripting (XSS).
