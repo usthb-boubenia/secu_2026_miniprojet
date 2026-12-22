@@ -12,7 +12,7 @@
  
 ## 1️⃣ 🌍 Contexte et objectifs
  
-Une application Web peut répondre à tous ses besoins fonctionnels et rester vulnérable : données divulguées ou modifiées, comptes usurpés, service indisponible. Dans ce projet, vous concevez une application, vous l’attaquez en laboratoire, vous la corrigez, puis vous la faites évoluer vers des services distribués et la déployez.
+Une application Web peut répondre à tous ses besoins fonctionnels et rester vulnérable : données divulguées ou modifiées, comptes usurpés, service indisponible. Dans ce projet, vous concevez une application, vous l’attaquez, vous la corrigez, puis vous la faites évoluer vers des services distribués et la déployez.
  
 À l’issue du projet, chaque étudiant doit savoir :
  
