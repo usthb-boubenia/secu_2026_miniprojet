@@ -33,7 +33,7 @@ Chaque équipe propose une application originale répondant à un besoin réel, 
 L’application respecte les contraintes suivantes :
  
 - **Deux modules interdépendants.** Le module A gère les entités E1, le module B les entités E2. A a besoin des données de B pour fonctionner.
-- **Au moins deux profils** aux droits distincts.
+- **Au moins deux type de profils** aux droits distincts (ex: profil administrateur)
 - **Au moins une opération impliquant les deux modules** et modifiant des données, avec un comportement défini en cas d’échec.
 - **Données fictives** uniquement.
  
