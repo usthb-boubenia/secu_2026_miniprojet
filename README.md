@@ -4,8 +4,7 @@
  
 ---
 
----
-![Tableau de bord](assets/Banière.PNG)
+
  
 ## 📅 Date limite de remise
  
