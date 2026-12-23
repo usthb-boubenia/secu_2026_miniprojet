@@ -6,7 +6,7 @@
  
 ## 📅 Date limite de remise
  
-**07 janvier 2027** 🕛 à minuit (23h59)
+**08 janvier 2027** 🕛 à minuit (23h59)
  
 ---
  
