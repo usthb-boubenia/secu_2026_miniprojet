@@ -3,6 +3,9 @@
 3e année ingénieur informatique, spécialité sécurité · Module Web · Équipes de 6
  
 ---
+
+---
+![Tableau de bord](assets/Banière.PNG)
  
 ## 📅 Date limite de remise
  
